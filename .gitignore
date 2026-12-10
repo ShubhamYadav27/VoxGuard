@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# Environment & secrets
+.env*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# Node / Next.js
+src/web/node_modules/
+src/web/.next/
+src/web/out/
+src/web/.env*.local
+*.tsbuildinfo
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

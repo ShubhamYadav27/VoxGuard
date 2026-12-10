@@ -1,0 +1,16 @@
+name: voxguard-eval
+
+services:
+  eval:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: ["voxguard", "eval"]
+    environment:
+      VOXGUARD_ENV: ${VOXGUARD_ENV:-development}
+      VOXGUARD_LLM_PROVIDER: ${VOXGUARD_LLM_PROVIDER:-local_fallback}
+      VOXGUARD_VERIFIER_PROVIDER: ${VOXGUARD_VERIFIER_PROVIDER:-}
+      VOXGUARD_GEMINI_MODEL: ${VOXGUARD_GEMINI_MODEL:-gemini-3.5-flash-lite}
+      VOXGUARD_GEMINI_VERIFIER_MODEL: ${VOXGUARD_GEMINI_VERIFIER_MODEL:-gemini-3.1-flash-lite}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
